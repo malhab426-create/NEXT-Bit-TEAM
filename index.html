@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -363,7 +364,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:60px 24px
     
 
     <div class="hero-supervisor reveal">
-      بإشراف المهندسة القديرة: سوسن صفاف
+      بأشراف المهندسة القديرة: سوسن صفصاف
     </div>
 
     <div class="hero-buttons">
@@ -543,7 +544,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:60px 24px
         <div class="service-icon">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
         </div>
-        <h3>Mobile Applications</h3>
+        <h3>Mobile Apps</h3>
         <p>تطبيقات بتشتغل على Android و iOS. بنركز على تجربة المستخدم.</p>
       </div>
 
@@ -551,7 +552,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:60px 24px
         <div class="service-icon">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
         </div>
-        <h3>Desktop Applications</h3>
+        <h3>Desktop Software</h3>
         <p>برامج كمبيوتر للويندوز والماك. بنشتغل عليها بتركيز وبحب.</p>
       </div>
 
@@ -666,11 +667,12 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:60px 24px
 const team = [
   { name:'محمد الشب',          role:'IT Engineer', color:'#F08080' },
   { name:'احمد ربيع الشب',     role:'IT Engineer', color:'#81b29a' },
+    { name:'عبد اللطيف ابو عريضة',role:'IT Engineer', color:'#e07a5f' },
+
   { name:'خالد اعبيد',         role:'IT Engineer', color:'#f2cc8f' },
   { name:'زيد طلاع',           role:'IT Engineer', color:'#e07a5f' },
   { name:'عبدالله الدامان',    role:'IT Engineer', color:'#81b29a' },
   { name:'محمد الشيخ',         role:'IT Engineer', color:'#f2cc8f' },
-  { name:'عبد اللطيف ابو عريضة',role:'IT Engineer', color:'#e07a5f' },
   { name:'محمد محسن',          role:'IT Engineer', color:'#81b29a' },
   { name:'حاكم عبد الرحيم',    role:'IT Engineer', color:'#f2cc8f' },
   { name:'مصطفى شعبان',        role:'IT Engineer', color:'#e07a5f' },
@@ -679,19 +681,20 @@ const team = [
   { name:'محمد خميس',          role:'IT Engineer', color:'#e07a5f' },
   { name:'المعتصم بالله المحمد',          role:'IT Engineer', color:'#e07a5f' },
   { name:'ابراهيم جبل',          role:'IT Engineer', color:'#e07a5f' },
-  { name:'أسلام العلي',        role:'IT Engineer', color:'#81b29a' },
+    { name:'عبد الرحمن القاسم',        role:'IT Engineer', color:'#81b29a' },
+
+  { name:'إسلام العلي',        role:'IT Engineer', color:'#81b29a' },
   { name:'مي الراعي',          role:'IT Engineer', color:'#f2cc8f' },
   { name:'زهراء الشب',         role:'IT Engineer', color:'#e07a5f' },
   { name:'راما محمد',          role:'IT Engineer', color:'#81b29a' },
   { name:'اسراء شيخو',         role:'IT Engineer', color:'#f2cc8f' },
   { name:'رقية شربو',          role:'IT Engineer', color:'#e07a5f' },
-  { name:'روان حج عمر',        role:'IT Engineer', color:'#81b29a' },
   { name:'ندى الحسن',          role:'IT Engineer', color:'#f2cc8f' },
-  { name:'ايه ياسين',          role:'IT Engineer', color:'#e07a5f' },
+  { name:'آية ياسين',          role:'IT Engineer', color:'#e07a5f' },
   { name:'رنيم جعويك',          role:'IT Engineer', color:'#F08080' },
 ];
 
-const teamGrid = document.getEntBlemeyId('teamGrid');
+const teamGrid = document.getElementById('teamGrid');
 team.forEach(m => {
   const card = document.createElement('div');
   card.className = 'member reveal';
